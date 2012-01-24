@@ -10,7 +10,7 @@ Some versions of Jpmobile are released for corresponding Rails version.
  <tr>
   <td>0.0.8</td>
   <td>2.3.X</td>
-  <td>rails-2-3</td>
+  <td>jpmobile/jpmobile@tree/rails-2-3</td>
   <td>maintenance only</td>
  </tr>
  <tr>
