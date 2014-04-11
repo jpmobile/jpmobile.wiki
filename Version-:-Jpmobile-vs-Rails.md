@@ -8,10 +8,16 @@ Some versions of Jpmobile are released for corresponding Rails version.
   <th>Status</th>
  </tr>
  <tr>
-  <td>4.0.X</td>
-  <td>4.0.X</td>
+  <td>4.1.X</td>
+  <td>4.1.X</td>
   <td><a href="https://github.com/jpmobile/jpmobile">master</a></td>
   <td>in development</td>
+ </tr>
+ <tr>
+  <td>4.0.X</td>
+  <td>4.0.X</td>
+  <td><a href="https://github.com/jpmobile/jpmobile/tree/rails-4-0">branches/rails-4-0</a></td>
+  <td>maintenance only</td>
  </tr>
  <tr>
   <td>3.0.X</td>
