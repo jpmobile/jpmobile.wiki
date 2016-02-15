@@ -1,46 +1,12 @@
 Some versions of Jpmobile are released for corresponding Rails version.
 
-<table>
- <tr>
-  <th>jpmobile version</th>
-  <th>Rails version</th>
-  <th>github branch</th>
-  <th>Status</th>
- </tr>
- <tr>
-  <td>4.1.X</td>
-  <td>4.1.X</td>
-  <td><a href="https://github.com/jpmobile/jpmobile">master</a></td>
-  <td>in development</td>
- </tr>
- <tr>
-  <td>4.0.X</td>
-  <td>4.0.X</td>
-  <td><a href="https://github.com/jpmobile/jpmobile/tree/rails-4-0">branches/rails-4-0</a></td>
-  <td>maintenance only</td>
- </tr>
- <tr>
-  <td>3.0.X</td>
-  <td>3.2.X</td>
-  <td><a href="https://github.com/jpmobile/jpmobile/tree/rails-3-2">branches/rails-3-2</a></td>
-  <td>maintenance only</td>
- </tr>
- <tr>
-  <td>2.0.X</td>
-  <td>3.1.X</td>
-  <td><a href="https://github.com/jpmobile/jpmobile/tree/rails-3-1">branches/rails-3-1</a></td>
-  <td>maintenance only</td>
- </tr>
- <tr>
-  <td>1.0.X</td>
-  <td>3.0.X</td>
-  <td><a href="https://github.com/jpmobile/jpmobile/tree/rails-3-0">branches/rails-3-0</a></td>
-  <td>maintenance only</td>
- </tr>
- <tr>
-  <td>0.0.8</td>
-  <td>2.3.X</td>
-  <td><a href="https://github.com/jpmobile/jpmobile/tree/rails-2-3">branches/rails-2-3</a></td>
-  <td>maintenance only</td>
- </tr>
-</table>
+| jpmobile version | Rails version | GitHub branch | Status |
+|------------------|---------------|---------------|--------|
+| 5.0.x            | 5.0.x         | master        | development |
+| 4.2.x            | 4.2.x         | rails4-2      | maintenance only |
+| 4.1.x            | 4.1.x         | rails4-1      | maintenance only |
+| 4.0.x            | 4.0.x         | rails4-0      | maintenance only |
+| 3.0.x            | 3.2.x         | rails3-2      | not supported |
+| 2.0.x            | 3.1.x         | rails3-1      | not supported |
+| 1.0.x            | 3.0.x         | rails3-0      | not supported |
+| 0.0.8            | 2.3.x         | rails2-3      | not supported |
