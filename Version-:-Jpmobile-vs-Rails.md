@@ -1,4 +1,4 @@
-Some versions of Jpmobile are released for corresponding Rails version.
+Please use the correcponding version of jpmobile for Rails version.
 
 | jpmobile version | Rails version | GitHub branch | Status |
 |------------------|---------------|---------------|--------|
