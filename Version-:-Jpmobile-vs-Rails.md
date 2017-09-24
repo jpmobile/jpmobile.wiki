@@ -5,8 +5,8 @@ Please use the correcponding version of jpmobile for Rails version.
 | 5.1.x            | 5.1.x         | master        | development |
 | 5.0.x            | 5.0.x         | rails-5-0      | maintenance only |
 | 4.2.x            | 4.2.x         | rails-4-2      | maintenance only |
-| 4.1.x            | 4.1.x         | rails-4-1      | maintenance only |
-| 4.0.x            | 4.0.x         | rails-4-0      | maintenance only |
+| 4.1.x            | 4.1.x         | rails-4-1      | not supported |
+| 4.0.x            | 4.0.x         | rails-4-0      | not supported |
 | 3.0.x            | 3.2.x         | rails-3-2      | not supported |
 | 2.0.x            | 3.1.x         | rails-3-1      | not supported |
 | 1.0.x            | 3.0.x         | rails-3-0      | not supported |
