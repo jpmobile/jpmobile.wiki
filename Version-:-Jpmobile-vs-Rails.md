@@ -2,7 +2,7 @@ Please use the corresponding version of jpmobile for Rails version.
 
 | jpmobile version | Rails version | GitHub branch | Status |
 |------------------|---------------|---------------|--------|
-| edge            | edge         | master      | development |
+| 6.0.x            | 6.0.x         | master      | development |
 | 5.2.x            | 5.2.x         | rails-5-2      | maintenance only |
 | 5.1.x            | 5.1.x         | rails-5-1      | maintenance only |
 | 5.0.x            | 5.0.x         | rails-5-0      | maintenance only |
