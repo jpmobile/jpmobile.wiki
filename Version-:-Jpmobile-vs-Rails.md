@@ -3,6 +3,7 @@ Please use the corresponding version of jpmobile for Rails version.
 | jpmobile version | Rails version | GitHub branch | Status |
 |------------------|---------------|---------------|--------|
 | 7.1.x            | 7.1.x         | master      | development |
+| 7.1.x            | 7.1.x         | rails-7-1      | maintenance only |
 | 7.0.x            | 7.0.x         | rails-7-0      | maintenance only |
 | 6.1.x            | 6.1.x         | rails-6-1      | maintenance only |
 | 6.0.x            | 6.0.x         | rails-6-0      | not supporte |
